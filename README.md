@@ -2,16 +2,6 @@
 
 I'm passionate about cybersecurity and enjoy learning how attacks happen, how threats can be identified and how organisations can strengthen their security. My main interests are Incident Response, Threat Management and defensive security.
 
-## Experience summary
-My experience covers governance, risk and compliance (GRC), business continuity and cybersecurity consulting, including work with German clients and stakeholders. I have worked on gap assessments, control reviews, audit remediation, security documentation and management reporting, and have supported SOC strategy and SIEM onboarding discussions.
-
-Before moving into cybersecurity, I worked in operations and client-facing roles, where I coordinated across teams, protected confidential financial data and supported security awareness among colleagues.
-
-## Certifications and training
-- ISC2 Certified in Cybersecurity (CC)
-- CompTIA Security+ (SY0-701)
-- ISO/IEC 27001 Lead Implementer (training course)
-
 Below are my hands-on projects. Each project is in its own branch.
 
 ## Projects
