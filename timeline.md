@@ -16,7 +16,13 @@
 
   ![Recurring connections](screenshots/05-regular-connections.png)
 * **23:18 – Credential access (T1003.001):** A command was executed to dump LSASS memory on WS-ENG-11. We don't have proof of whether it was successful.
+
+  ![LSASS memory dump command](screenshots/12-lsass-dump-command.png)
+
 * **23:39 – Lateral movement (T1021.001):** The account `adm.krueger` logged in to SRV-FILE01 from WS-ENG-11.
+
+  ![adm.krueger login to SRV-FILE01](screenshots/13-admin-login-to-file-server.png)
+
 * **23:54 – File preparation (T1560):** The Finance and Engineering folders were compressed.
 
   ![File preparation (T1560)](screenshots/06-folders-compressed.png)
@@ -35,6 +41,9 @@
 
   ![Ransomware data encryption (T1486)](screenshots/11-file-server-activity.png)
 * **From 01:45 – Lateral movement attempts (T1021.002):** SRV-FILE01 attempted to connect to 4 other computers over port 445 but the attempts were unsuccessful.
+
+  ![Blocked connections on port 445](screenshots/14-blocked-smb-connections.png)
+
 
 ## Indicators of Compromise
 
