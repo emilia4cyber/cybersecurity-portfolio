@@ -1,5 +1,8 @@
 # Vulnerability Analysis Portfolio: CVE-2025-21311
 
+[← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** NVD, CVSS
+
+
 ## Overview
 
 This repository showcases my analysis of **CVE-2025-21311**, a **Windows NTLM Elevation of Privilege Vulnerability**.
