@@ -1,45 +1,50 @@
 # Detection rules
 
-This folder has two rules. A detection rule tells a security tool what to look for in logs, so that it can raise an alert.
+This folder contains two detection rules for suspicious activity identified during the investigation.
 
-**Sigma** is a common way of writing these rules, so they can be converted for different security tools. **YAML** (`.yml`) is the plain text format the rules are written in: each line is a name and a value, and the indentation shows what belongs together.
+Detection rules help security teams identify specific patterns in log data and generate alerts when potentially malicious activity is detected.
 
-## How to read a rule
+The rules are written in Sigma, a common format that can be adapted for different SIEM platforms. They use YAML (`.yml`), a simple text format for organizing the rule's settings and conditions.
 
-| Line in the file | What it means |
+| Field | Description |
 |---|---|
-| `title` | The name of the rule |
-| `description` | What the rule is looking for |
-| `logsource` | Which logs to search |
-| `detection` | What has to appear in those logs |
-| `condition` | How the search terms are combined |
-| `falsepositives` | Normal activity that could also trigger the alert |
-| `level` | How serious the alert is |
+| `title` | Name of the rule |
+| `description` | What the rule is designed to detect |
+| `logsource` | Type of logs being monitored |
+| `detection` | Events or patterns the rule looks for |
+| `condition` | Defines when an alert should be triggered |
+| `falsepositives` | Legitimate activity that could trigger the rule |
+| `level` | Alert severity |
 | `tags` | The matching MITRE ATT&CK technique |
 
-## Rule 1: Password spraying
-File: [`password-spraying.yml`](password-spraying.yml)
+---
 
-Password spraying means trying a few passwords on many accounts. The rule raises an alert when one IP address fails to log in to five or more different accounts within 15 minutes. `4625` is the Windows code for a failed login.
+**File:** [password-spraying.yml](password-spraying.yml)
 
-**What to do**
-1. Check whether a login from the same IP address later succeeded.
-2. Block the IP address, unless it belongs to the company.
-3. If an account was accessed, disable it and reset its password.
-4. Make sure multi-factor authentication is required.
-5. Check what the account did after logging in.
+Password spraying involves trying the same password against multiple user accounts. This rule is designed to detect one IP address generating failed login attempts against five or more different accounts within 15 minutes.
 
-## Rule 2: Recovery disabled
-File: [`recovery-disabled.yml`](recovery-disabled.yml)
+**Recommended response:**
+1. Check whether a successful login followed the failed attempts.
+2. Investigate the source IP and determine whether it belongs to a legitimate company network.
+3. If the activity is confirmed as malicious, block the source and secure any affected accounts.
+4. Check whether MFA is enabled for the affected accounts.
+5. Review the activity that followed the suspicious login.
 
-Windows can keep earlier copies of files, called shadow copies. Attackers often delete them before encrypting data, so the victim cannot easily restore it. The rule looks for PowerShell commands that delete these copies or turn off Windows recovery.
+---
 
-**What to do**
+**File:** [recovery-disabled.yml](recovery-disabled.yml)
+
+Windows can keep earlier copies of files, called shadow copies. Ransomware attackers may try to delete these copies or disable recovery options before encrypting files.
+
+This rule looks for PowerShell commands involving `vssadmin` and `bcdedit` that may indicate an attempt to disable recovery.
+
+**Recommended response:**
 1. Check whether an administrator planned this change.
-2. If not, disconnect the computer from the network, but leave it switched on.
-3. Disable the account that ran the command.
-4. Check that the backups are safe.
-5. Save the evidence and look for the same commands on other computers.
+2. If not, disconnect the computer from the network, but leave it switched on (for forensic evidence).
+3. Identify the account that executed the commands and secure it.
+4. Check whether backups are still available and have not been affected.
+5. Look for similar activity on other systems.
 
-## Limits
-These are practice rules. They have not been tested in a security tool, and field names may need to be changed to match real logs.
+---
+
+These rules were created as part of a practice investigation. They have not been tested in a live SIEM environment. Field mappings and detection logic may need to be adjusted depending on the log source and security platform.
