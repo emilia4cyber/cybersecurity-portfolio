@@ -12,6 +12,6 @@ This project simulates a phishing email that impersonates the courier company Sa
 - A MITRE ATT&CK mapping and recommendations for users
 
 ## File
-[Sameday delivery email.md](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/Phishing-simulation-for-cyber-defense/Sameday%20delivery%20email.md)
+[Sameday delivery email.md](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/my-cybersecurity-projects/phishing-simulation/Sameday%20delivery%20email.md)
 
 This is a simulation for awareness training only. The fake website was never created and nothing here is meant to be used against anyone.

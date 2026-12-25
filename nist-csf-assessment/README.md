@@ -10,8 +10,8 @@ This is not an official assessment and it was not requested by Microsoft.
 ## Files
 | File | Content |
 |---|---|
-| [About the project.md](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/NIST-Cybersecurity-Framework-%28CSF%29-2.0-Project/About%20the%20project.md) | Short introduction |
-| [NIST CSF 2.0 Assessment_Microsoft.xls](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/NIST-Cybersecurity-Framework-%28CSF%29-2.0-Project/NIST%20CSF%202.0%20Assessment_Microsoft.xls) | The framework and my assessment, with evidence and comments (download to open in Excel) |
+| [About the project.md](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/my-cybersecurity-projects/nist-csf-assessment/About%20the%20project.md) | Short introduction |
+| [NIST CSF 2.0 Assessment_Microsoft.xls](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/my-cybersecurity-projects/nist-csf-assessment/NIST%20CSF%202.0%20Assessment_Microsoft.xls) | The framework and my assessment, with evidence and comments (download to open in Excel) |
 
 ## Categories assessed
 - **Govern:** GV.OC, GV.RM

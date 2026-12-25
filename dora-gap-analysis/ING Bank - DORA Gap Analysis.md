@@ -48,7 +48,7 @@ The purpose of this assessment is to evaluate ING Bank’s compliance with the D
 
 ING Bank is committed to ensuring its operations are aligned with all the 5 pillars of DORA.
 
-After completing the DORA Assessment Book [link to Workbook](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/DORA-gap-analysis-report/DORA%20Assessment%20Workbook-%20ING.pdf), I came to the following conclusions:
+After completing the DORA Assessment Book [link to Workbook](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/my-cybersecurity-projects/dora-gap-analysis/DORA%20Assessment%20Workbook-%20ING.pdf), I came to the following conclusions:
 
  **1.ICT Risk Management**
 - ING has a strong developed ICT risk management framework, aligned with DORA, NIS2, and ISO 27001.

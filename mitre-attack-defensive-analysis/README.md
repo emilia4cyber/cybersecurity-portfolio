@@ -24,5 +24,5 @@ These events alone do not prove credential dumping or lateral movement. They hav
 ## Files
 | File | Content |
 |---|---|
-| [Credential Dumping Detection.md](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/MITRE-ATT%26CK-defensive-analysis-on-Win/Credential%20Dumping%20Detection.md) | Logon events and mitigation |
-| [Lateral-Movement-RDP.md](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/MITRE-ATT%26CK-defensive-analysis-on-Win/Lateral-Movement-RDP.md) | RDP test, logs and best practices |
+| [Credential Dumping Detection.md](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/my-cybersecurity-projects/mitre-attack-defensive-analysis/Credential%20Dumping%20Detection.md) | Logon events and mitigation |
+| [Lateral-Movement-RDP.md](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/my-cybersecurity-projects/mitre-attack-defensive-analysis/Lateral-Movement-RDP.md) | RDP test, logs and best practices |
