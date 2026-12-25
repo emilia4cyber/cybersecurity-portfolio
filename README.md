@@ -16,7 +16,7 @@ With this project I wanted to create a  Backup plan, in which to include IAM rol
 
 ### 3. Backup Plans & Vaults
 - Configured backup plans for RDS, DynamoDB, and EFS
-- Stored backups in dedicated vaults with cross-region replication to Asia Pacific (Mumbai)
+- Stored backups in dedicated vaults, with cross-region copies from the primary region, Asia Pacific (Mumbai)
 
 ### 4. Backup Vault Lock
 - Applied a 4-year lock on `Dynamo-Backup-Vault` to prevent accidental deletion
