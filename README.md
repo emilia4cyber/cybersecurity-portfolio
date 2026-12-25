@@ -1,16 +1,19 @@
+# NIST CSF 2.0 Assessment: Microsoft
 
-# Cybersecurity Portfolio  
- 
- Welcome to my **Cybersecurity Portfolio**!
- I am passionate about **cybersecurity, threat detection, and log analysis**, and I constantly seek to **deepen my knowledge** in this ever-evolving field.  
+In this practice project I assessed Microsoft's cybersecurity practices against the NIST Cybersecurity Framework (CSF) 2.0, using publicly available information. The assessment is dated 30 January 2025.
 
-I hold a **CompTIA Security+ certification** and an **IBM Cybersecurity Analyst diploma**, and I am dedicated to gaining hands-on experience by working on real-world security projects.  
- Here, I showcase my hands-on projects in **information security and cybersecurity** using different tools (see branches).  
+This is not an official assessment and it was not requested by Microsoft.
 
-## How to Use  
-1. **Explore Each Branch**: Click on the links above to view individual projects.  
-2. **Download PDFs**: Each project contains a detailed report with screenshots.  
-3. **Reach Out**: Feel free to connect for discussions or feedback!
+## Files
+| File | Content |
+|---|---|
+| [About the project.md](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/NIST-Cybersecurity-Framework-%28CSF%29-2.0-Project/About%20the%20project.md) | Short introduction |
+| [NIST CSF 2.0 Assessment_Microsoft.xls](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/NIST-Cybersecurity-Framework-%28CSF%29-2.0-Project/NIST%20CSF%202.0%20Assessment_Microsoft.xls) | The framework and my assessment, with evidence and comments (download to open in Excel) |
 
-4. Thank you for your time!
-
+## Categories assessed
+- **Govern:** GV.OC, GV.RM
+- **Identify:** ID.AM, ID.RA
+- **Protect:** PR.AA, PR.AT
+- **Detect:** DE.CM, DE.AE
+- **Respond:** RS.MA, RS.CO
+- **Recover:** RC.RP
