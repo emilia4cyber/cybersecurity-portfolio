@@ -2,7 +2,7 @@
 
 [← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** Wireshark, VirusTotal
 
- This branch contains my **Wireshark network security projects**, where I analyzed real-time network traffic to detect potential security threats.  
+ This folder contains my **Wireshark network security projects**, where I analyzed real-time network traffic to detect potential security threats.  
 
 ##  Project Overview  
 This project focuses on:  
@@ -11,7 +11,7 @@ This project focuses on:
 -  **Inspecting website access logs**  
 -  **Investigating security threats**  
 
-##  Files in This Branch  
+##  Files in This Folder  
 - **The PDF file** contains:  
   -  **Live packet capture** analysis  
   -  **Website access investigation**  

@@ -2,7 +2,7 @@
 
 [← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** Splunk, SPL
 
-This branch contains my **Splunk cybersecurity projects**, where I analyze security logs, detect threats, and create dashboards and alerts.  
+This folder contains my **Splunk cybersecurity projects**, where I analyze security logs, detect threats, and create dashboards and alerts.  
 
 ##  Project Overview  
 This project includes:  
@@ -11,7 +11,7 @@ This project includes:
 -  **Alerts setup**: Configuring Splunk alerts for suspicious activity  
 -  **Threat hunting**: Analyzing logs for security insights  
 
-##  Files in This Branch  
+##  Files in This Folder  
 - **The PDF file** contains:  
   -  **Two exercises** on security data analysis  
   -  **Splunk queries** used for investigation  
