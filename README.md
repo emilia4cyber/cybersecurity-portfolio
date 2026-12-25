@@ -1,5 +1,8 @@
 # Patch Management with Patch My PC
 
+[← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** Patch My PC
+
+
 In this project I used Patch My PC to find and update outdated software on a Windows machine.
 
 ## What I did
@@ -14,3 +17,6 @@ In this project I used Patch My PC to find and update outdated software on a Win
 
 ## File
 [patchmypc project.pdf](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/patchmypc-project/patchmypc%20project.pdf): the full report with details
+
+## Read the report
+**[Open the report](Patch%20My%20PC%20report.md)**: the same content as the PDF, laid out as a page.
