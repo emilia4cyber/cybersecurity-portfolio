@@ -1,5 +1,8 @@
 # NIST CSF 2.0 Assessment: Microsoft
 
+[← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** NIST CSF 2.0
+
+
 In this practice project I assessed Microsoft's cybersecurity practices against the NIST Cybersecurity Framework (CSF) 2.0, using publicly available information. The assessment is dated 30 January 2025.
 
 This is not an official assessment and it was not requested by Microsoft.
