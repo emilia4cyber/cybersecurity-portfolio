@@ -1,6 +1,6 @@
 # Cybersecurity Portfolio
 
-Hi, I'm Emilia, an **Information Security Consultant** based in Bucharest.
+I'm passionate about cybersecurity and enjoy learning how attacks happen, how threats can be identified and how organisations can strengthen their security. My main interests are Incident Response, Threat Management and defensive security.
 
 ## Experience summary
 My experience covers governance, risk and compliance (GRC), business continuity and cybersecurity consulting, including work with German clients and stakeholders. I have worked on gap assessments, control reviews, audit remediation, security documentation and management reporting, and have supported SOC strategy and SIEM onboarding discussions.
