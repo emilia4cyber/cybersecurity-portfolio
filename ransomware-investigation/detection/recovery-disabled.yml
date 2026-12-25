@@ -1,0 +1,23 @@
+title: Shadow copies deleted or Windows recovery disabled via PowerShell
+status: experimental
+description: Detects commands often run shortly before ransomware encrypts files.
+logsource:
+    product: windows
+    category: ps_script
+detection:
+    shadows:
+        ScriptBlockText|contains|all:
+            - 'vssadmin'
+            - 'delete shadows'
+    recovery:
+        ScriptBlockText|contains|all:
+            - 'bcdedit'
+            - 'recoveryenabled No'
+    condition: shadows or recovery
+falsepositives:
+    - Planned maintenance by administrators (check for a change ticket)
+    - Some backup tools that remove old shadow copies
+level: high
+tags:
+    - attack.impact
+    - attack.t1490
