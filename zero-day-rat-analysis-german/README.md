@@ -7,7 +7,7 @@
 
 Dieses Projekt analysiert Zero-Day RAT, ein neu identifiziertes kommerzielles Mobile-Spyware-Toolkit, das vollständigen Fernzugriff auf Android- und iOS-Geräte bietet.
 
-## In der Präsentation sind die folgenden beigefügt:
+## Die Präsentation enthält:
 
 1. **Bedrohungsübersicht und Angreifer-Fähigkeiten**
 
@@ -19,9 +19,9 @@ Dieses Projekt analysiert Zero-Day RAT, ein neu identifiziertes kommerzielles Mo
 
 5. **Präventionsmaßnahmen**
 
-ZeroDayRAT ermöglicht eine umfassende Überwachung, darunter Geräteprofilierung, SMS-Überwachung, Keylogging, Live-Zugriff auf Kamera und Mikrofon, GPS-Tracking sowie Diebstahl von Bank- und Kryptowährungen. 
+ZeroDayRAT ermöglicht eine umfassende Überwachung, darunter Geräteprofilierung, SMS-Überwachung, Keylogging, Live-Zugriff auf Kamera und Mikrofon, GPS-Tracking sowie Diebstahl von Bankdaten und Kryptowährungen. 
 
-Das Projekt wurde von mir initiiert, um ein besseres Verständnis für aktuelle Mobile-Bedrohungen zu entwickeln und das Security-Awareness-Bewusstsein zu stärken.
+Das Projekt wurde von mir initiiert, um ein besseres Verständnis für aktuelle Mobile-Bedrohungen zu entwickeln und die Security Awareness zu stärken.
 
 ## Präsentation
 

@@ -21,7 +21,7 @@ This project includes:
   -  **Findings & interpretations**  
 
 ##  Data Source  
-- The analysis was performed using **zip data from [secrepo.com and docs.splunk.com]**, ingested into Splunk for security monitoring.  
+- The analysis was performed using **sample data from secrepo.com and docs.splunk.com**, ingested into Splunk for security monitoring.  
 
 ##  Skills Demonstrated  
 - Writing **Splunk SPL queries**  
@@ -30,4 +30,4 @@ This project includes:
 - Threat hunting using real-world data  
 
 ## Read the report
-**[Open the report](Splunk%20report.md)**: the same content as the PDF, laid out as a page.
+**[Open the report](Splunk%20report.md)**: the report as a web page, with language corrections.

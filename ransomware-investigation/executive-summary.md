@@ -12,7 +12,7 @@ Files on the company's main file server, `SRV-FILE01`, were encrypted during the
 * **Further spread:** Attempts to connect to four other computers were blocked, suggesting that the attacker may have tried to spread the attack.
 
 ## Immediate priorities
-1. **Isolate affected systems** (disconnect `SRV-FILE01` and other compromised workstations from the network, while preserving evidence for forensic investigation).
+1. **Isolate affected systems** (disconnect `SRV-FILE01`, the backup server `SRV-BKP01` and other compromised workstations from the network, while preserving evidence for forensic investigation).
 2. **Secure compromised accounts** (disable affected accounts, reset passwords and enforce MFA for all VPN access).
 3. **Check backup integrity** (verify that offline or immutable backups are available and have not been affected).
 4. **Investigate possible data theft** (review firewall, proxy and network logs to identify what was transferred, to which destination and when).

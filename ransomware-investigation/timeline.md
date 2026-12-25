@@ -6,13 +6,13 @@
 * **22:14 – Initial access (T1078):** Successful VPN login with the username `t.hoffmann`. MFA was not enforced.
 
   ![Initial access (T1078)](screenshots/02-vpn-login-without-mfa.png)
-* **22:33–22:47 – Discovery (T1069.002, T1059.001):** The attacker explores the environment (cmd: `whoami /all`) and downloads a script.
+* **22:33–22:47 – Discovery (T1069.002, T1059.001):** The attacker explored the environment (commands: `whoami /all`, `net group "Domain Admins" /domain`) and downloaded a script.
 
   ![Discovery (T1069.002, T1059.001)](screenshots/03-discovery-and-script-download.png)
 * **22:49 – Persistence (T1053.005):** A scheduled task ("OneDrive Sync Helper") was created to execute the script every 10 minutes.
 
   ![Persistence (T1053.005)](screenshots/04-scheduled-task.png)
-* **22:59–02:29 – Recurring connections:** The hostname "WS-ENG-11" regularly connected to IP `203.0.113.77` approximately every 10 minutes.
+* **22:59–02:29 – Recurring connections:** The computer "WS-ENG-11" regularly connected to IP `203.0.113.77` approximately every 10 minutes.
 
   ![Recurring connections](screenshots/05-regular-connections.png)
 * **23:18 – Credential access (T1003.001):** A command was executed to dump LSASS memory on WS-ENG-11. We don't have proof of whether it was successful.
@@ -26,15 +26,15 @@
 * **23:54 – File preparation (T1560):** The Finance and Engineering folders were compressed.
 
   ![File preparation (T1560)](screenshots/06-folders-compressed.png)
-* **11 Dec, 00:21 – Possible data exfiltration (T1048):** Approximately 1.87 GB (bytes_out: 1873400211) was uploaded from SRV-FILE01 to an unknown destination (IP `203.0.113.77`).
+* **11 Dec, 00:21 – Possible data exfiltration (T1048):** Approximately 1.87 GB (bytes_out: 1873400211) was uploaded from SRV-FILE01 to an external destination (`files-sync-portal.example`, IP `203.0.113.77`).
 
   ![Possible data exfiltration (T1048)](screenshots/07-large-upload.png)
 * **01:12 – Archive deletion (T1070.004):** The archive was deleted.
 
   ![Archive deletion (T1070.004)](screenshots/08-archive-deleted.png)
-* **01:24–01:32 – Recovery constraint (T1489, T1490):** The backup service was stopped, shadow copies were deleted and recovery options were disabled.
+* **01:21–01:32 – Recovery blocked (T1489, T1490):** `adm.krueger` logged in to the backup server `SRV-BKP01` (01:21) and stopped the backup service there. Shadow copies were then deleted and recovery options disabled on `SRV-FILE01`.
 
-  ![Recovery constraint (T1489, T1490)](screenshots/09-backup-and-recovery-disabled.png)
+  ![Recovery blocked (T1489, T1490)](screenshots/09-backup-and-recovery-disabled.png)
 * **01:42 – Ransomware data encryption (T1486):** A suspicious program ("svchost32.exe") was executed against the shared folders ("D:\Shares").
 
   ![Ransomware data encryption (T1486)](screenshots/10-encryptor-started.png)

@@ -5,7 +5,7 @@
 ## 1. Evidence Preservation
 Before making changes to affected systems:
 
-* Preserve forensic evidence from `WS-ENG-11` and `SRV-FILE01`, including memory and disk images where possible.
+* Preserve forensic evidence from `WS-ENG-11`, `SRV-FILE01` and `SRV-BKP01`, including memory and disk images where possible.
 * Secure VPN, Windows, PowerShell and network logs to prevent them from being overwritten.
 * Record all investigation and response activities, including timestamps and responsible persons.
 * Maintain a clear chain of custody for collected evidence (for recording who did what and when).
@@ -13,7 +13,7 @@ Before making changes to affected systems:
 ## 2. Containment
 The priority is to prevent further spread while minimizing disruption to business operations.
 
-* Isolate `WS-ENG-11` and `SRV-FILE01` from the network.
+* Isolate `WS-ENG-11`, `SRV-FILE01` and `SRV-BKP01` from the network.
 * Disable the potentially compromised accounts `t.hoffmann` and `adm.krueger`, end their sessions and reset their passwords.
 * Block suspicious IP addresses and domains identified in the investigation, after verifying them against the evidence (`203.0.113.45`, `203.0.113.77`, `cdn-update-check.example` and `files-sync-portal.example`).
 * Enforce MFA for all VPN connections.

@@ -7,14 +7,14 @@
 
 ## Project Overview
 
-This repository demonstrates my practical understanding of **ISO 27001 Risk Management** through a **Risk Assessment** and **Risk Treatment Plan** for a fictional laptop/computers supplier company, named **Heroland**. 
-This project is accomplished after successfully completing the course **ISO/IEC 27001 Lead Implementer**.
+This folder demonstrates my practical understanding of **ISO 27001 Risk Management** through a **Risk Assessment** and **Risk Treatment Plan** for a fictional laptop and computer supplier company, named **Heroland**. 
+I completed this project after successfully finishing the course **ISO/IEC 27001 Lead Implementer**.
 
 ##  Files explanation
 
 - **`Risk_Assessment_Template.xlsx`**: Template for assessing risks based on ISO 27001.
-- **`Risk_Assessment_Example.pdf`**: Hier I completed the risk assessment for **Heroland**, including risk scores and ownerships.
-- **`Risk_Treatment_Plan_Example.md`**: In this MD I have offered mitigation actions against the risks found previously.
+- **`Risk_Assessment_Example.pdf`**: Here I completed the risk assessment for **Heroland**, including risk scores and ownerships.
+- **`Risk_Treatment_Plan_Example.md`**: In this file I propose mitigation actions for the risks identified in the assessment.
 
 ## Concepts Demonstrated
 

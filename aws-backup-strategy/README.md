@@ -5,7 +5,7 @@
 [← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** AWS Backup, SNS, EventBridge
 
 
-With this project I wanted to create a  Backup plan, in which to include IAM role configuration, cross-region backups, automated alerts, and disaster recovery.
+With this project I wanted to create a backup plan that includes IAM role configuration, cross-region backups, automated alerts, and disaster recovery.
 
 ## Steps I followed:
 
@@ -29,6 +29,6 @@ With this project I wanted to create a  Backup plan, in which to include IAM rol
 ### 5. Automated Backup Alerts
 - **SNS:** Created `BackupAlerts` topic and email subscription
 - **EventBridge:** Created `BackupStatusAlerts` rule linked to SNS
-- Tested by simulating a backup failure and confirmed email alerts
+- Tested by simulating a backup failure and confirming the email alerts
 
 Hope you find my work interesting! :)

@@ -5,10 +5,10 @@
 
 ## NIST Cybersecurity Framework (CSF) 2.0 Project  
 The **NIST Cybersecurity Framework (CSF) 2.0** is a widely used guideline that helps organizations better understand, assess, prioritize, and communicate their cybersecurity efforts.  
-This project showcases my experience working with the **NIST CSF Excel tool**, demonstrating my ability to analyze, implement, and assess different cybersecurity controls.  
+This project showcases my experience working with the **NIST CSF Excel tool**, demonstrating my ability to analyze and assess different cybersecurity controls.  
 
 ## About This Project  
-This repository contains an **Excel cybersecurity assessment** of the company Microsoft, based on the NIST CSF framework.  
+This folder contains an **Excel cybersecurity assessment** of Microsoft, based on the NIST CSF framework.  
 It includes a detailed evaluation of Microsoft’s security posture, covering the **Identify, Protect, Detect, Respond, Recover, and Govern** functions.  
 
 ## Summary  

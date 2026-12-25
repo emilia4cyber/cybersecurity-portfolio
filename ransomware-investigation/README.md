@@ -16,7 +16,7 @@ The evidence suggests that the attacker gained access through the VPN using the 
 The attacker then used the account `adm.krueger` to access the file server `SRV-FILE01`, disabling the recovery options and encrypting the files on the server.
 
 ## What remains unconfirmed
-The Finance and Engineering folders were compressed, and approximately 1.87 GB of data was sent to an unknown destination (`files-sync-portal.example`). It's uncertain whether the compressed files were actually transferred.
+The Finance and Engineering folders were compressed, and approximately 1.87 GB of data was sent to an external destination (`files-sync-portal.example`). It's uncertain whether the compressed files were actually transferred.
 
 ## Project Structure
 | File / Folder | Description |

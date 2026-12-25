@@ -21,4 +21,4 @@ In this project I used Patch My PC to find and update outdated software on a Win
 [patchmypc project.pdf](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/my-cybersecurity-projects/patch-management/patchmypc%20project.pdf): the full report with details
 
 ## Read the report
-**[Open the report](Patch%20My%20PC%20report.md)**: the same content as the PDF, laid out as a page.
+**[Open the report](Patch%20My%20PC%20report.md)**: the report as a web page, with language corrections.
