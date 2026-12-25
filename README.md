@@ -1,5 +1,8 @@
 # AWS Backup Strategy Project Overview
 
+[← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** AWS Backup, SNS, EventBridge
+
+
 With this project I wanted to create a  Backup plan, in which to include IAM role configuration, cross-region backups, automated alerts, and disaster recovery.
 
 ## Steps I followed:

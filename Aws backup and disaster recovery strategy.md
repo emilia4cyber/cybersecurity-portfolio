@@ -1,5 +1,8 @@
 # AWS Backup and Disaster Recovery Strategy
 
+[← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** AWS Backup, SNS, EventBridge
+
+
 ## About the project
 This project provides  an example of a well-defined AWS Backup plan , including IAM role configuration, cross-region backups, automated alerts, and disaster recovery planning. 
 
@@ -68,4 +71,3 @@ Some of the challenges encountered included missing policies (which I had to cre
 - How to recover fast the services in case of regional outage or other distasters
 
 - How to automate alerts or processes and to reduce manual effort.
-
