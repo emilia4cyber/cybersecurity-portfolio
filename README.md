@@ -1,5 +1,8 @@
 # Exposing Threat Behavior with Any.Run Sandbox  
 
+[← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** Any.Run, VirusTotal
+
+
 ## About the Project  
 This project demonstrates my ability to detect and analyze malware using Any.Run, uncovering hidden functionalities and attack vectors. 
 
@@ -20,4 +23,3 @@ I simulated a real-world malware intrusion by analyzing a malicious document ext
 - Use **Wireshark** to monitor DNS & HTTP(S) traffic for anomalies.  
 - Set up **real-time alerts** for registry modifications.  
 - Integrate findings with **SIEM** for proactive threat detection.
-
