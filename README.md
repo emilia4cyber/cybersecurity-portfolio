@@ -1,15 +1,16 @@
+# Patch Management with Patch My PC
 
-# Cybersecurity Portfolio  
- 
- Welcome to my **Cybersecurity Portfolio**!
- I am passionate about **cybersecurity, threat detection, and log analysis**, and I constantly seek to **deepen my knowledge** in this ever-evolving field.  
+In this project I used Patch My PC to find and update outdated software on a Windows machine.
 
-I hold a **CompTIA Security+ certification** and an **IBM Cybersecurity Analyst diploma**, and I am dedicated to gaining hands-on experience by working on real-world security projects.  
- Here, I showcase my hands-on projects in **information security and cybersecurity** using different tools (see branches).  
+## What I did
+1. Installed the tool and checked for outdated applications.
+2. Updated the selected applications and verified the result.
+3. Reviewed the logs.
 
-## How to Use  
-1. **Explore Each Branch**: Click on the links above to view individual projects.  
-2. **Download PDFs**: Each project contains a detailed report with screenshots.  
-3. **Reach Out**: Feel free to connect for discussions or feedback!
+## What I found
+- Applications such as Google Chrome, Microsoft Visual C++, Zoom and VLC were updated.
+- Chrome could not be updated at first because it was running.
+- The logs showed exit codes `0` (success) and `3010` (restart required).
 
-4. Thank you for your time!
+## File
+[patchmypc project.pdf](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/patchmypc-project/patchmypc%20project.pdf): the full report with details
