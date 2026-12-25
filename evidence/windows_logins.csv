@@ -1,0 +1,112 @@
+﻿timestamp_utc,event_id,result,username,source_host,source_ip,target_host,logon_type,auth_method,mfa
+2026-12-10 01:00:00,4624,success,svc_backup,SRV-BKP01,10.20.1.30,SRV-FILE01,5 (Service),Kerberos,n/a
+2026-12-10 05:00:00,4624,success,svc_backup,SRV-BKP01,10.20.1.30,SRV-FILE01,5 (Service),Kerberos,n/a
+2026-12-10 07:01:06,4624,success,m.schulz,WS-HR-02,10.20.11.22,SRV-APP01,2 (Interactive),Kerberos,n/a
+2026-12-10 07:05:07,4624,success,l.wagner,WS-ENG-04,10.20.12.34,SRV-APP01,2 (Interactive),Kerberos,n/a
+2026-12-10 07:20:27,4624,success,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-10 07:31:09,4624,success,m.schulz,WS-HR-02,10.20.11.22,SRV-FILE01,2 (Interactive),Kerberos,n/a
+2026-12-10 07:33:18,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 07:38:04,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 07:45:15,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 08:02:10,4625,failure,m.schulz,WS-HR-02,10.20.11.22,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-10 08:02:11,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-10 08:02:30,4625,failure,m.schulz,WS-HR-02,10.20.11.22,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-10 08:02:50,4625,failure,m.schulz,WS-HR-02,10.20.11.22,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-10 08:03:18,4624,success,m.schulz,WS-HR-02,10.20.11.22,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-10 08:05:39,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-APP01,2 (Interactive),Kerberos,n/a
+2026-12-10 08:24:51,4625,failure,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 08:27:56,4624,success,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-FILE01,2 (Interactive),Kerberos,n/a
+2026-12-10 08:42:30,4624,success,l.wagner,WS-ENG-04,10.20.12.34,SRV-FILE01,2 (Interactive),Kerberos,n/a
+2026-12-10 08:48:25,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-FILE01,2 (Interactive),Kerberos,n/a
+2026-12-10 08:50:26,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 08:51:59,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 09:00:00,4624,success,svc_backup,SRV-BKP01,10.20.1.30,SRV-FILE01,5 (Service),Kerberos,n/a
+2026-12-10 09:00:12,4624,success,l.wagner,WS-ENG-04,10.20.12.34,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 09:08:11,4624,success,l.wagner,WS-ENG-04,10.20.12.34,SRV-FILE01,2 (Interactive),Kerberos,n/a
+2026-12-10 09:09:54,4624,success,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 09:12:38,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 09:17:38,4624,success,m.schulz,WS-HR-02,10.20.11.22,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 09:33:38,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 09:34:33,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-APP01,2 (Interactive),Kerberos,n/a
+2026-12-10 09:34:33,4624,success,m.schulz,WS-HR-02,10.20.11.22,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 09:35:12,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 09:35:30,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 09:48:28,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 09:50:51,4624,success,m.schulz,WS-HR-02,10.20.11.22,SRV-APP01,2 (Interactive),Kerberos,n/a
+2026-12-10 10:11:39,4624,success,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 10:21:47,4624,success,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 10:52:52,4624,success,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-APP01,2 (Interactive),Kerberos,n/a
+2026-12-10 10:57:16,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-10 11:13:01,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-FILE01,2 (Interactive),Kerberos,n/a
+2026-12-10 11:13:35,4624,success,l.wagner,WS-ENG-04,10.20.12.34,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-10 11:16:20,4624,success,m.schulz,WS-HR-02,10.20.11.22,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 11:29:50,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 11:34:11,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 11:50:15,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 11:59:41,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 12:00:11,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-APP01,2 (Interactive),Kerberos,n/a
+2026-12-10 12:01:41,4624,success,l.wagner,WS-ENG-04,10.20.12.34,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 12:02:00,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-FILE01,2 (Interactive),Kerberos,n/a
+2026-12-10 12:34:54,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-FILE01,2 (Interactive),Kerberos,n/a
+2026-12-10 13:00:00,4624,success,svc_backup,SRV-BKP01,10.20.1.30,SRV-FILE01,5 (Service),Kerberos,n/a
+2026-12-10 13:05:43,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-10 13:33:01,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 13:43:10,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 13:43:54,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 13:45:25,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 13:52:33,4624,success,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 13:56:27,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-FILE01,2 (Interactive),Kerberos,n/a
+2026-12-10 14:06:03,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 14:25:33,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-APP01,2 (Interactive),Kerberos,n/a
+2026-12-10 14:37:14,4624,success,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 14:38:42,4624,success,l.wagner,WS-ENG-04,10.20.12.34,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-10 14:45:19,4624,success,m.schulz,WS-HR-02,10.20.11.22,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 14:59:43,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-10 15:10:52,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 15:15:41,4624,success,l.wagner,WS-ENG-04,10.20.12.34,SRV-FILE01,2 (Interactive),Kerberos,n/a
+2026-12-10 15:31:00,4624,success,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 15:37:06,4625,failure,a.kaya,WS-FIN-09,10.20.10.19,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-10 15:59:11,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 16:03:58,4625,failure,m.schulz,WS-HR-02,10.20.11.22,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 16:07:42,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 16:08:22,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 16:15:08,4624,success,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-APP01,2 (Interactive),Kerberos,n/a
+2026-12-10 16:17:43,4625,failure,j.becker,WS-FIN-07,10.20.10.17,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 16:35:31,4624,success,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 16:38:13,4624,success,m.schulz,WS-HR-02,10.20.11.22,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 16:45:53,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 16:53:46,4624,success,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 17:00:00,4624,success,svc_backup,SRV-BKP01,10.20.1.30,SRV-FILE01,5 (Service),Kerberos,n/a
+2026-12-10 17:03:25,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-10 17:21:11,4624,success,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-APP01,2 (Interactive),Kerberos,n/a
+2026-12-10 17:35:00,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 17:42:21,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 17:51:15,4624,success,m.schulz,WS-HR-02,10.20.11.22,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-10 17:55:23,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-FILE01,2 (Interactive),Kerberos,n/a
+2026-12-10 18:24:26,4624,success,a.kaya,WS-FIN-09,10.20.10.19,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 18:36:23,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 19:05:41,4624,success,adm.krueger,ADM-JUMP01,10.20.2.5,SRV-APP01,10 (RemoteInteractive),Kerberos,n/a
+2026-12-10 19:08:02,4624,success,s.richter,WS-SAL-03,10.20.13.13,SRV-FILE01,2 (Interactive),Kerberos,n/a
+2026-12-10 19:46:33,4624,success,l.wagner,WS-ENG-04,10.20.12.34,SRV-DC01,3 (Network),Kerberos,n/a
+2026-12-10 19:49:26,4624,success,l.wagner,WS-ENG-04,10.20.12.34,SRV-APP01,2 (Interactive),Kerberos,n/a
+2026-12-10 20:50:58,4624,success,t.hoffmann,WS-ENG-11,10.20.12.41,SRV-APP01,3 (Network),Kerberos,n/a
+2026-12-10 21:00:00,4624,success,svc_backup,SRV-BKP01,10.20.1.30,SRV-FILE01,5 (Service),Kerberos,n/a
+2026-12-10 21:58:10,4625,failure,j.becker,-,203.0.113.45,VPN-GW01,VPN,password,n/a
+2026-12-10 21:59:26,4625,failure,m.schulz,-,203.0.113.45,VPN-GW01,VPN,password,n/a
+2026-12-10 22:00:20,4625,failure,a.kaya,-,203.0.113.45,VPN-GW01,VPN,password,n/a
+2026-12-10 22:01:45,4625,failure,l.wagner,-,203.0.113.45,VPN-GW01,VPN,password,n/a
+2026-12-10 22:02:26,4625,failure,s.richter,-,203.0.113.45,VPN-GW01,VPN,password,n/a
+2026-12-10 22:03:10,4625,failure,adm.krueger,-,203.0.113.45,VPN-GW01,VPN,password,n/a
+2026-12-10 22:04:53,4625,failure,t.hoffmann,-,203.0.113.45,VPN-GW01,VPN,password,n/a
+2026-12-10 22:05:40,4625,failure,j.becker,-,203.0.113.45,VPN-GW01,VPN,password,n/a
+2026-12-10 22:07:01,4625,failure,a.kaya,-,203.0.113.45,VPN-GW01,VPN,password,n/a
+2026-12-10 22:08:50,4625,failure,t.hoffmann,-,203.0.113.45,VPN-GW01,VPN,password,n/a
+2026-12-10 22:14:37,4624,success,t.hoffmann,-,203.0.113.45,VPN-GW01,VPN,password,not_enforced
+2026-12-10 22:29:05,4624,success,t.hoffmann,VPN-CLIENT,10.20.200.15,WS-ENG-11,10 (RemoteInteractive),password,n/a
+2026-12-10 23:39:48,4624,success,adm.krueger,WS-ENG-11,10.20.12.41,SRV-FILE01,10 (RemoteInteractive),password,n/a
+2026-12-11 00:28:29,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-11 00:34:38,4624,success,l.wagner,WS-ENG-04,10.20.12.34,SRV-FILE01,3 (Network),Kerberos,n/a
+2026-12-11 01:21:15,4624,success,adm.krueger,SRV-FILE01,10.20.1.20,SRV-BKP01,3 (Network),NTLM,n/a
+2026-12-11 02:50:07,4624,success,j.becker,WS-FIN-07,10.20.10.17,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-11 03:51:53,4624,success,l.wagner,WS-ENG-04,10.20.12.34,SRV-DC01,2 (Interactive),Kerberos,n/a
+2026-12-11 04:39:24,4624,success,m.schulz,WS-HR-02,10.20.11.22,SRV-DC01,3 (Network),Kerberos,n/a
