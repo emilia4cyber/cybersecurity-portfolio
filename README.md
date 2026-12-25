@@ -1,6 +1,10 @@
-# Cybersecurity Portfolio
+# Hi, I'm Emilia! 👋
 
-I'm passionate about cybersecurity and enjoy learning how attacks happen, how threats can be identified and how organisations can strengthen their security. My main interests are Incident Response, Threat Management and defensive security.
+I'm passionate about cybersecurity and enjoy learning how cyber threats work, how attacks can be detected and how organisations can better protect themselves.
+
+I'm particularly interested in Incident Response, Threat Management and defensive security. I use hands-on projects to explore these areas and keep developing my skills.
+
+# Cybersecurity Portfolio
 
 Below are my hands-on projects, grouped by area. Each project is in its own folder.
 
@@ -49,4 +53,4 @@ Below are my hands-on projects, grouped by area. Each project is in its own fold
 | ![](https://img.shields.io/badge/%20-bf3989?style=flat-square) [Phishing simulation](https://github.com/emilia4cyber/cybersecurity-portfolio/tree/my-cybersecurity-projects/phishing-simulation) | MITRE ATT&CK | Showing how phishing works and how to recognise it |
 
 ## Contact
-Feel free to connect for discussions or feedback. Thank you for your time!
+Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/emilia96m/) for discussions or feedback. Thank you for your time!
