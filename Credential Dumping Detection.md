@@ -1,5 +1,8 @@
 # Credential Dumping Detection - detailed report
 
+[← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** Windows Event Viewer, RDP
+
+
 In this report, I detect the technique T1003 called **Credential Dumping**.
 
 According to attack.mitre.org, " Adversaries may attempt to dump credentials to obtain account login and credential material, normally in the form of a hash or a clear text password. Credentials can be obtained from OS caches, memory, or structures. Credentials can then be used to perform Lateral Movement and access restricted information."
@@ -63,4 +66,3 @@ https://attack.mitre.org/techniques/T1003/
 ---
 ### Summary
 By examining **Event IDs 4624** and **4672**, I could get insights about **user logons** and **privileged access** , which could help me prevent credential dumping. 
-
