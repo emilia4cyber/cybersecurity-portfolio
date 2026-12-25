@@ -1,14 +1,25 @@
-This report detects the Credential Dumping (T1003) and thhe Lateral Movement (TA0008) techniques using Windows Event Logs and Command Prompt and RDT. 
-I`ve focused here on detecting suspicious activities through two key Event IDs:
-a.4624 (Logon): indicating successful logon attempts.
-b.4672 (Special Logon): indicating privileged account logons.
+# MITRE ATT&CK Defensive Analysis on Windows
 
-Short intro:
--Event ID 4624: indicates unusual times or sources from where the logs are generated.
--Event ID 4672: shows logons for accounts with administrator rights.
+In this practice project I looked at what Windows Event Logs record for activity related to two MITRE ATT&CK areas: Credential Dumping (T1003) and Lateral Movement (TA0008).
 
-Mitigation techniques:
-- MFA for privileged accounts.
-- Regularly monitor logon events for suspicious behavior.
-- Implement least privilege for all users.
-- Restrict RDP access
+## What I did
+- Enabled security auditing, ran a command, and reviewed the logon events in Event Viewer. No credential dumping tool or technique was run.
+- Connected from one of my own laptops to another over RDP on a personal hotspot, then reviewed the logs and the active session.
+
+## Event IDs reviewed
+- **4624 (Logon):** a successful logon. Unusual times or sources are worth checking.
+- **4672 (Special Logon):** a logon with administrator-level rights.
+
+These events alone do not prove credential dumping or lateral movement. They have to be read together with other evidence.
+
+## Mitigation
+- MFA for privileged accounts
+- Regular monitoring of logon events
+- Least privilege for all users
+- Restricted RDP access
+
+## Files
+| File | Content |
+|---|---|
+| [Credential Dumping Detection.md](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/MITRE-ATT%26CK-defensive-analysis-on-Win/Credential%20Dumping%20Detection.md) | Logon events and mitigation |
+| [Lateral-Movement-RDP.md](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/MITRE-ATT%26CK-defensive-analysis-on-Win/Lateral-Movement-RDP.md) | RDP test, logs and best practices |
