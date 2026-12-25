@@ -1,11 +1,18 @@
+# Cybersecurity Portfolio
 
-# Cybersecurity Portfolio  
- 
- Welcome to my **Cybersecurity Portfolio**!
- I am passionate about **cybersecurity, threat detection, and log analysis**, and I constantly seek to **deepen my knowledge** in this ever-evolving field.  
+Hi, I'm Emilia, an **Information Security Consultant** based in Bucharest.
 
-I hold a **CompTIA Security+ certification** and an **IBM Cybersecurity Analyst diploma**, and I am dedicated to gaining hands-on experience by working on real-world security projects.  
- Here, I showcase my hands-on projects in **information security and cybersecurity**. Each project is in its own branch.
+## Experience summary
+My experience covers governance, risk and compliance (GRC), business continuity and cybersecurity consulting, including work with German clients and stakeholders. I have worked on gap assessments, control reviews, audit remediation, security documentation and management reporting, and have supported SOC strategy and SIEM onboarding discussions.
+
+Before moving into cybersecurity, I worked in operations and client-facing roles, where I coordinated across teams, protected confidential financial data and supported security awareness among colleagues.
+
+## Certifications and training
+- ISC2 Certified in Cybersecurity (CC)
+- CompTIA Security+ (SY0-701)
+- ISO/IEC 27001 Lead Implementer (training course)
+
+Below are my hands-on projects. Each project is in its own branch.
 
 ## Projects
 | Project |
