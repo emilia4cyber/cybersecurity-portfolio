@@ -1,3 +1,8 @@
+# Windows Locker Ransomware Analysis
+
+[← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** OpenCTI, AlienVault OTX
+
+
 This repository contains a comprehensive threat intelligence analysis of Windows Locker Ransomware using OpenCTI.
 
 The report details MITRE ATT&CK mappings, Indicators of Compromise (IOC), along with detection & mitigation strategies against the ransomware threat.

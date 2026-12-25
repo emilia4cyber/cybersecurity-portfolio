@@ -1,5 +1,8 @@
 # Windows Locker Ransomware Analysis
 
+[← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** OpenCTI, AlienVault OTX
+
+
 ## Introduction
 This report provides an in-depth analysis of **Windows Locker Ransomware**, a new cyber threat targeting organizations across various industries. 
 Using OpenCTI, I have detailed the tactics, techniques, and procedures (TTPs) associated with this ransomware to the MITRE ATT&CK framework, analyzed its Indicators of Compromise (IOC), and provided valuable tips for detection and mitigation.
@@ -68,5 +71,3 @@ Using OpenCTI, I have detailed the tactics, techniques, and procedures (TTPs) as
 ## Conclusion
 - Windows Locker ransomware adopt advanced techniques for encryption, persistence, and defense evasion.
 - As SOC analysts we would have to adopt different approaches against this type of threat: EDR, SIEM, network segmentation, clear incident response plans.
-
-
