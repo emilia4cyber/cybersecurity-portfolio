@@ -1,5 +1,7 @@
 # DORA Gap Analysis: ING Bank
 
+![DORA gap analysis](https://img.shields.io/badge/DORA%20gap%20analysis-116329?style=flat-square)
+
 [← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** DORA, NIST CSF, ISO 27001
 
 

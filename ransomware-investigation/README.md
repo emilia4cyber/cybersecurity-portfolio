@@ -1,5 +1,7 @@
 # From Alert to Recovery: a ransomware investigation
 
+![Ransomware investigation](https://img.shields.io/badge/Ransomware%20investigation-b31d28?style=flat-square)
+
 [← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** Excel, Sigma, MITRE ATT&CK
 
 

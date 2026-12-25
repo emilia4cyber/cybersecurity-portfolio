@@ -1,5 +1,7 @@
 # Splunk Log Analysis
 
+![Splunk log analysis](https://img.shields.io/badge/Splunk%20log%20analysis-0a3069?style=flat-square)
+
 [← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** Splunk, SPL
 
 This folder contains my **Splunk cybersecurity projects**, where I analyze security logs, detect threats, and create dashboards and alerts.  

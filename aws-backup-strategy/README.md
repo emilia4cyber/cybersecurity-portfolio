@@ -1,5 +1,7 @@
 # AWS Backup Strategy Project Overview
 
+![AWS backup strategy](https://img.shields.io/badge/AWS%20backup%20strategy-1b9aaa?style=flat-square)
+
 [← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** AWS Backup, SNS, EventBridge
 
 

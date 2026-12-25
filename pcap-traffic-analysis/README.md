@@ -1,5 +1,7 @@
 # PCAP Traffic Analysis Report
 
+![PCAP traffic analysis](https://img.shields.io/badge/PCAP%20traffic%20analysis-368cf9?style=flat-square)
+
 [← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** DynamiteLab
 
 

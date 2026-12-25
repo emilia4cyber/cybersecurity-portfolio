@@ -1,5 +1,7 @@
 # Wireshark Network Analysis
 
+![Wireshark network analysis](https://img.shields.io/badge/Wireshark%20network%20analysis-0969da?style=flat-square)
+
 [← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** Wireshark, VirusTotal
 
  This folder contains my **Wireshark network security projects**, where I analyzed real-time network traffic to detect potential security threats.  

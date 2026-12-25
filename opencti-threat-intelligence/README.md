@@ -1,5 +1,7 @@
 # Windows Locker Ransomware Analysis
 
+![Windows Locker ransomware analysis](https://img.shields.io/badge/Windows%20Locker%20ransomware%20analysis-8250df?style=flat-square)
+
 [← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** OpenCTI, AlienVault OTX
 
 

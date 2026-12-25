@@ -1,5 +1,7 @@
 # Patch Management with Patch My PC
 
+![Patch management](https://img.shields.io/badge/Patch%20management-e16f24?style=flat-square)
+
 [← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** Patch My PC
 
 

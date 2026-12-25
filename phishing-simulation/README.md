@@ -1,5 +1,7 @@
 # Phishing Simulation: SameDay Delivery Email
 
+![Phishing simulation](https://img.shields.io/badge/Phishing%20simulation-bf3989?style=flat-square)
+
 [← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** MITRE ATT&CK
 
 
