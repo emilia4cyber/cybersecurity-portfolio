@@ -1,5 +1,8 @@
 #  PCAP Traffic Analysis Report
 
+[← Back to portfolio](https://github.com/emilia4cyber/cybersecurity-portfolio) &nbsp;|&nbsp; **Tools:** DynamiteLab
+
+
 ## Overview
 This report analyzes network traffic using **DynamiteLab**, the successor of PacketTotal. 
 
@@ -45,4 +48,3 @@ As a recommendation I suggest to further investigate, analyze and determine whet
 - To perform endpoint analysis if it`s possible (to look for suspicious processes or registry entries)
 - To correlate what I found (IP addresses, domain names etc)  with threat intelligence databases (e.g:VirusTotal)
 - To analyze the content of the data being exchanged in the big transfer and to see if it was made within a legitimate activity
-
