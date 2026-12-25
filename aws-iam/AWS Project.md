@@ -64,9 +64,9 @@ Screenshots: [1](https://ibb.co/BSMYb69) and [2](https://ibb.co/RkFhKbsy)
 4. Chose the actions ListBucket and GetObject to grant read-only access to S3.
 5. At resources I chose "all".
 6. Named the policy `S3-ReadOnly-Access` and created it.
-7. Applied the policy to test_user2025.
+7. Applied the policy to the IAM user `test_user2025`.
 
-> **Note:** IAM policies attach to IAM users, groups or roles. For users managed in IAM Identity Center, permissions are granted through permission sets.
+> **Note:** This IAM user is separate from the IAM Identity Center user with the same name created in Exercise 2. Identity Center users get their permissions through permission sets.
 
  ##  Proof of Work:
 Screenshots: [1](https://ibb.co/GfgfbpqF), [2](https://ibb.co/99v1VRnw) and [3](https://ibb.co/LXS7TcnW)
