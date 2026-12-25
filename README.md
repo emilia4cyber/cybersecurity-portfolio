@@ -13,7 +13,7 @@ I simulated a real-world malware intrusion by analyzing a malicious document ext
 
 ###  File & Network Analysis  
 - **Malicious File:** `2ec35da14989692e77df25d56c7b1d43a3e93a72ec2fc7cce67b2fa448744752.xlsm`  
-- **Indicators of Compromise (IOCs):** File hashes & suspicious registry changes.  
+- **Indicators of Compromise (IOCs):** File hashes of the malicious document.  
 - **Network Activity:** Connections to **ocsp.digicert.com**, **crl.microsoft.com** and other domains. Any.Run and VirusTotal rated the certificate check addresses as legitimate, so they do not prove C2 communication.  
 
 ##  Security Recommendations  
