@@ -14,8 +14,8 @@ Below are my hands-on projects, grouped by area. Each project is in its own bran
 ## Threat Detection & SIEM
 | Project | Tools / skills | What it demonstrates |
 |---|---|---|
-| [Splunk log analysis](https://github.com/emilia4cyber/cybersecurity-portfolio/tree/Splunk-project) | Splunk, SPL | Investigating failed logins and creating dashboards and alerts |
-| [MITRE ATT&CK defensive analysis](https://github.com/emilia4cyber/cybersecurity-portfolio/tree/MITRE-ATT%26CK-defensive-analysis-on-Win) | Windows Event Viewer, RDP | Finding logon evidence related to credential dumping and lateral movement |
+| [Splunk log analysis](https://github.com/emilia4cyber/cybersecurity-portfolio/tree/Splunk-project) | Splunk, SPL | Investigating failed SSH logins with dashboards and alerts, and reviewing Zeus malware data |
+| [MITRE ATT&CK defensive analysis](https://github.com/emilia4cyber/cybersecurity-portfolio/tree/MITRE-ATT%26CK-defensive-analysis-on-Win) | Windows Event Viewer, RDP | Reviewing Windows logon events (4624, 4672) and testing an RDP connection between two own laptops |
 | [Wireshark network analysis](https://github.com/emilia4cyber/cybersecurity-portfolio/tree/wireshark-projects) | Wireshark, VirusTotal | Capturing and filtering network traffic to check for anomalies |
 | [PCAP traffic analysis](https://github.com/emilia4cyber/cybersecurity-portfolio/tree/PCAP-Traffic-Analysis_-DynamiteLab) | DynamiteLab | Analysing a packet capture and identifying traffic to investigate |
 
