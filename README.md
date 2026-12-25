@@ -9,12 +9,12 @@ I simulated a real-world malware intrusion by analyzing a malicious document ext
 
 ###  Process & Registry Activity  
 - The malware executed via **WinRAR**
-- Registry modifications detected in `HKEY_CURRENT_USER\SOFTWARE\WinRAR\ArcHistory`, a potential persistence technique.  
+- WinRAR recorded the archive path in `HKEY_CURRENT_USER\SOFTWARE\WinRAR\ArcHistory`. This looks like normal WinRAR behaviour and should be read together with other activity.  
 
 ###  File & Network Analysis  
 - **Malicious File:** `2ec35da14989692e77df25d56c7b1d43a3e93a72ec2fc7cce67b2fa448744752.xlsm`  
 - **Indicators of Compromise (IOCs):** File hashes & suspicious registry changes.  
-- **Network Activity:** Outbound connections to **ocsp.digicert.com**, **crl.microsoft.com**, and other domains, potentially for C2 communication.  
+- **Network Activity:** Connections to **ocsp.digicert.com**, **crl.microsoft.com** and other domains. Any.Run and VirusTotal rated the certificate check addresses as legitimate, so they do not prove C2 communication.  
 
 ##  Security Recommendations  
 - Use **Wireshark** to monitor DNS & HTTP(S) traffic for anomalies.  
