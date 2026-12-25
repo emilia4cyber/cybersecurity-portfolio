@@ -1,10 +1,14 @@
+# Phishing Simulation: SameDay Delivery Email
 
-# About the project
- 
-In this new project I am planning to simulate a phishing email scenario associating it with MITRE ATT&CK techniques. 
-In addition, I will also provide with methods to protect and detect such phishing attacks early on, because it's better to prevent than "to treat".
+This project simulates a phishing email that impersonates the courier company SameDay, to show how such emails work and how to recognise them.
 
-# Purpose of the project
-To educate the users on how phishing emails work, how to stay safe and report suspicious activities.
+## What it contains
+- An email asking the recipient to re-confirm their house number within 24 hours
+- A "Track Order" button leading to a spoofed domain, and a `.docx` attachment
+- The warning signs: generic greeting, urgency, fake domain, attachment and grammar mistakes
+- A MITRE ATT&CK mapping and recommendations for users
 
-**The links and data do not exist, they are not real and do not represent a threat.
+## File
+[Sameday delivery email.md](https://github.com/emilia4cyber/cybersecurity-portfolio/blob/Phishing-simulation-for-cyber-defense/Sameday%20delivery%20email.md)
+
+This is a simulation for awareness training only. The fake website was never created and nothing here is meant to be used against anyone.
