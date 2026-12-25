@@ -14,8 +14,8 @@ It demonstrates my ability to investigate critical vulnerabilities, understand t
 
 - **CVE ID**: CVE-2025-21311
 - **Severity**: Critical (CVSS 9.8)
-- **Affected Systems**: Windows Server 2025, Windows Server 2022, Windows 11 (Version 24H2)
+- **Affected Systems**: Windows Server 2025, Windows Server 2022 (23H2 Edition), Windows 11 (Version 24H2)
 - **Exploit Availability**: No public PoC
-- **Mitigation**: Patch KB5050009
+- **Mitigation**: January 2025 security updates: KB5050009 (Windows 11 24H2, Server 2025) and KB5049984 (Server 2022 23H2)
 
 Thank you!
