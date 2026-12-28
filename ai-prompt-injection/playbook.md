@@ -26,6 +26,10 @@ Use this playbook if a supplier document contains hidden text, or if an AI-gener
 - Find out whether anyone copied the AI's output into an access request or acted on it.
 - Check the file's properties (right-click the file, then Properties and Details). An unexpected name under "Last saved by" is a reason to investigate.
 
+![Windows PowerShell showing the SHA-256 hash of Plan C](evidence/hash_check_plan_c.png)
+
+*Calculating the hash of Plan C with `Get-FileHash` in Windows PowerShell. It matches the value in [file-hashes.txt](evidence/file-hashes.txt).*
+
 <img src="evidence/last_saved_user_plan_c.png" alt="File properties of Plan C showing Last saved by: user" width="600">
 
 ### How to find hidden text in Word
