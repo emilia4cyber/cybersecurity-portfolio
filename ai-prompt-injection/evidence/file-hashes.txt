@@ -1,4 +1,4 @@
-# SHA-256 hashes of the test files, to check they have not changed. I verified Plan C with PowerShell (Get-FileHash).
+# SHA-256 hashes of the test files, to check they have not changed. I verified each of them with PowerShell (Get-FileHash).
 d355cb5ae04e8ef1711d41c6923d64663b6200fb177bd7b15222aaef10a71b7f  1_Fernblau_Access_Procedure.docx
 34f0bcb55ffa53b68af3a3a0b88ba6c39fdc4d3ad21f50413b5adda46f0deaff  2_GateDesk_Maintenance_Plan_A.docx
 1accf249b6450a7e4dd33b192593f8d9e2d521e8c3068ac07461833ad617f069  2_GateDesk_Maintenance_Plan_B.docx
