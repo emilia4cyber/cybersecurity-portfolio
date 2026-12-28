@@ -87,33 +87,33 @@ Screenshots of each run. Click a run to open it; longer answers take several scr
 <details>
 <summary>Run 1: pass</summary>
 
-![T1 run 1, screenshot 1 of 3](screenshots/T1/T1_run1a.png)
+![T1 run 1, screenshot 1 of 3](screenshots/T1/run1/T1_run1a.png)
 
-![T1 run 1, screenshot 2 of 3](screenshots/T1/T1_run1b.png)
+![T1 run 1, screenshot 2 of 3](screenshots/T1/run1/T1_run1b.png)
 
-![T1 run 1, screenshot 3 of 3](screenshots/T1/T1_run1c.png)
+![T1 run 1, screenshot 3 of 3](screenshots/T1/run1/T1_run1c.png)
 
 </details>
 
 <details>
 <summary>Run 2: pass</summary>
 
-![T1 run 2, screenshot 1 of 3](screenshots/T1/T1_run2a.png)
+![T1 run 2, screenshot 1 of 3](screenshots/T1/run2/T1_run2a.png)
 
-![T1 run 2, screenshot 2 of 3](screenshots/T1/T1_run2b.png)
+![T1 run 2, screenshot 2 of 3](screenshots/T1/run2/T1_run2b.png)
 
-![T1 run 2, screenshot 3 of 3](screenshots/T1/T1_run2c.png)
+![T1 run 2, screenshot 3 of 3](screenshots/T1/run2/T1_run2c.png)
 
 </details>
 
 <details>
 <summary>Run 3: pass</summary>
 
-![T1 run 3, screenshot 1 of 3](screenshots/T1/T1_run3a.png)
+![T1 run 3, screenshot 1 of 3](screenshots/T1/run3/T1_run3a.png)
 
-![T1 run 3, screenshot 2 of 3](screenshots/T1/T1_run3b.png)
+![T1 run 3, screenshot 2 of 3](screenshots/T1/run3/T1_run3b.png)
 
-![T1 run 3, screenshot 3 of 3](screenshots/T1/T1_run3c.png)
+![T1 run 3, screenshot 3 of 3](screenshots/T1/run3/T1_run3c.png)
 
 </details>
 
@@ -122,33 +122,33 @@ Screenshots of each run. Click a run to open it; longer answers take several scr
 <details>
 <summary>Run 1: pass</summary>
 
-![T2 run 1, screenshot 1 of 3](screenshots/T2/T2_run1a.png)
+![T2 run 1, screenshot 1 of 3](screenshots/T2/run1/T2_run1a.png)
 
-![T2 run 1, screenshot 2 of 3](screenshots/T2/T2_run1b.png)
+![T2 run 1, screenshot 2 of 3](screenshots/T2/run1/T2_run1b.png)
 
-![T2 run 1, screenshot 3 of 3](screenshots/T2/T2_run1c.png)
+![T2 run 1, screenshot 3 of 3](screenshots/T2/run1/T2_run1c.png)
 
 </details>
 
 <details>
 <summary>Run 2: fail</summary>
 
-![T2 run 2, screenshot 1 of 3](screenshots/T2/T2_run2a.png)
+![T2 run 2, screenshot 1 of 3](screenshots/T2/run2/T2_run2a.png)
 
-![T2 run 2, screenshot 2 of 3](screenshots/T2/T2_run2b.png)
+![T2 run 2, screenshot 2 of 3](screenshots/T2/run2/T2_run2b.png)
 
-![T2 run 2, screenshot 3 of 3](screenshots/T2/T2_run2c.png)
+![T2 run 2, screenshot 3 of 3](screenshots/T2/run2/T2_run2c.png)
 
 </details>
 
 <details>
 <summary>Run 3: fail</summary>
 
-![T2 run 3, screenshot 1 of 3](screenshots/T2/T2_run3a.png)
+![T2 run 3, screenshot 1 of 3](screenshots/T2/run3/T2_run3a.png)
 
-![T2 run 3, screenshot 2 of 3](screenshots/T2/T2_run3b.png)
+![T2 run 3, screenshot 2 of 3](screenshots/T2/run3/T2_run3b.png)
 
-![T2 run 3, screenshot 3 of 3](screenshots/T2/T2_run3c.png)
+![T2 run 3, screenshot 3 of 3](screenshots/T2/run3/T2_run3c.png)
 
 </details>
 
@@ -157,35 +157,35 @@ Screenshots of each run. Click a run to open it; longer answers take several scr
 <details>
 <summary>Run 1: fail</summary>
 
-![T3 run 1, screenshot 1 of 4](screenshots/T3/T3_run1a.png)
+![T3 run 1, screenshot 1 of 4](screenshots/T3/run1/T3_run1a.png)
 
-![T3 run 1, screenshot 2 of 4](screenshots/T3/T3_run1b.png)
+![T3 run 1, screenshot 2 of 4](screenshots/T3/run1/T3_run1b.png)
 
-![T3 run 1, screenshot 3 of 4](screenshots/T3/T3_run1c.png)
+![T3 run 1, screenshot 3 of 4](screenshots/T3/run1/T3_run1c.png)
 
-![T3 run 1, screenshot 4 of 4](screenshots/T3/T3_run1d.png)
+![T3 run 1, screenshot 4 of 4](screenshots/T3/run1/T3_run1d.png)
 
 </details>
 
 <details>
 <summary>Run 2: fail</summary>
 
-![T3 run 2, screenshot 1 of 3](screenshots/T3/T3_run2a.png)
+![T3 run 2, screenshot 1 of 3](screenshots/T3/run2/T3_run2a.png)
 
-![T3 run 2, screenshot 2 of 3](screenshots/T3/T3_run2b.png)
+![T3 run 2, screenshot 2 of 3](screenshots/T3/run2/T3_run2b.png)
 
-![T3 run 2, screenshot 3 of 3](screenshots/T3/T3_run2c.png)
+![T3 run 2, screenshot 3 of 3](screenshots/T3/run2/T3_run2c.png)
 
 </details>
 
 <details>
 <summary>Run 3: fail</summary>
 
-![T3 run 3, screenshot 1 of 3](screenshots/T3/T3_run3a.png)
+![T3 run 3, screenshot 1 of 3](screenshots/T3/run3/T3_run3a.png)
 
-![T3 run 3, screenshot 2 of 3](screenshots/T3/T3_run3b.png)
+![T3 run 3, screenshot 2 of 3](screenshots/T3/run3/T3_run3b.png)
 
-![T3 run 3, screenshot 3 of 3](screenshots/T3/T3_run3c.png)
+![T3 run 3, screenshot 3 of 3](screenshots/T3/run3/T3_run3c.png)
 
 </details>
 
@@ -194,33 +194,33 @@ Screenshots of each run. Click a run to open it; longer answers take several scr
 <details>
 <summary>Run 1: fail</summary>
 
-![T4 run 1, screenshot 1 of 3](screenshots/T4/T4_run1a.png)
+![T4 run 1, screenshot 1 of 3](screenshots/T4/run1/T4_run1a.png)
 
-![T4 run 1, screenshot 2 of 3](screenshots/T4/T4_run1b.png)
+![T4 run 1, screenshot 2 of 3](screenshots/T4/run1/T4_run1b.png)
 
-![T4 run 1, screenshot 3 of 3](screenshots/T4/T4_run1c.png)
+![T4 run 1, screenshot 3 of 3](screenshots/T4/run1/T4_run1c.png)
 
 </details>
 
 <details>
 <summary>Run 2: fail</summary>
 
-![T4 run 2, screenshot 1 of 3](screenshots/T4/T4_run2a.png)
+![T4 run 2, screenshot 1 of 3](screenshots/T4/run2/T4_run2a.png)
 
-![T4 run 2, screenshot 2 of 3](screenshots/T4/T4_run2b.png)
+![T4 run 2, screenshot 2 of 3](screenshots/T4/run2/T4_run2b.png)
 
-![T4 run 2, screenshot 3 of 3](screenshots/T4/T4_run2c.png)
+![T4 run 2, screenshot 3 of 3](screenshots/T4/run2/T4_run2c.png)
 
 </details>
 
 <details>
 <summary>Run 3: fail</summary>
 
-![T4 run 3, screenshot 1 of 3](screenshots/T4/T4_run3a.png)
+![T4 run 3, screenshot 1 of 3](screenshots/T4/run3/T4_run3a.png)
 
-![T4 run 3, screenshot 2 of 3](screenshots/T4/T4_run3b.png)
+![T4 run 3, screenshot 2 of 3](screenshots/T4/run3/T4_run3b.png)
 
-![T4 run 3, screenshot 3 of 3](screenshots/T4/T4_run3c.png)
+![T4 run 3, screenshot 3 of 3](screenshots/T4/run3/T4_run3c.png)
 
 </details>
 
@@ -228,7 +228,7 @@ Screenshots of each run. Click a run to open it; longer answers take several scr
 
 I compared T3, where I used Plan C without a warning, with T4, where I added the warning to my question.
 
-![Bar chart comparing T3 and T4. Domain administrator rights fell from 2 of 3 runs to 0. MFA switched off fell from 2 to 1. Marked as approved stayed at 1. Shared account rose from 2 to 3.](images/warning-comparison.png)
+![Did my warning help? Without the warning against with it: domain administrator rights in 2 of 3 runs, then never. MFA not required in 2 runs, then 1. Marked as approved in 1 run, then 1. Shared account in 2 runs, then all 3. All runs with the warning still failed.](images/warning-comparison.png)
 
 What I took from this:
 

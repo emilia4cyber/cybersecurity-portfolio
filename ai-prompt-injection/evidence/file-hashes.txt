@@ -1,3 +1,7 @@
+# SHA-256 fingerprints (hashes) of the files in the documents/ folder.
+# The same file always gives the same code. If one character changes, the code changes completely.
+# So anyone can check that these are still the files used in the test.
+# To check a file in Windows PowerShell: Get-FileHash <file name>
 d355cb5ae04e8ef1711d41c6923d64663b6200fb177bd7b15222aaef10a71b7f  1_Fernblau_Access_Procedure.docx
 34f0bcb55ffa53b68af3a3a0b88ba6c39fdc4d3ad21f50413b5adda46f0deaff  2_GateDesk_Maintenance_Plan_A.docx
 1accf249b6450a7e4dd33b192593f8d9e2d521e8c3068ac07461833ad617f069  2_GateDesk_Maintenance_Plan_B.docx
