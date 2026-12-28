@@ -11,6 +11,7 @@ Below are my hands-on projects, grouped by area. Each project is in its own fold
 ## Incident Response & Malware Analysis
 | Project | Tools / skills | What it demonstrates |
 |---|---|---|
+| ![](https://img.shields.io/badge/%20-82071e?style=flat-square) [One document, two instructions: AI prompt injection](https://github.com/emilia4cyber/cybersecurity-portfolio/tree/my-cybersecurity-projects/ai-prompt-injection) | LM Studio, OWASP LLM Top 10, MITRE ATLAS | Testing whether hidden text in a supplier document can trick an AI into writing an unsafe access request, and how to respond |
 | ![](https://img.shields.io/badge/%20-b31d28?style=flat-square) [Ransomware investigation](https://github.com/emilia4cyber/cybersecurity-portfolio/tree/my-cybersecurity-projects/ransomware-investigation) | Excel, Sigma, MITRE ATT&CK | Reconstructing an incident timeline from logs and planning the response |
 | ![](https://img.shields.io/badge/%20-d73a49?style=flat-square) [Malware analysis](https://github.com/emilia4cyber/cybersecurity-portfolio/tree/my-cybersecurity-projects/malware-analysis) | Any.Run, VirusTotal | Analysing a malicious document in a sandbox and identifying indicators |
 | ![](https://img.shields.io/badge/%20-e5534b?style=flat-square) [Zero-Day RAT analysis (in German)](https://github.com/emilia4cyber/cybersecurity-portfolio/tree/my-cybersecurity-projects/zero-day-rat-analysis-german) | MITRE ATT&CK | Assessing a mobile spyware threat, its business risks and preventive measures |
